@@ -1,0 +1,15 @@
+                                 Projeto de doações
+                                 
+                                 
+Este projeto facilita em fazer doações,onde peermite que as pessoas podem se registrar no sistema e fazer doações para apoiar diferentes causas sociais.
+
+Também permite que pessoas ou organizações criem as suas próprias campanhas para que possam obter ajuda em termos monetários ou de alguma outra forma.
+
+E no final o sistema gera um relatório das atividades feitas dentro do sistema.
+ 
+ 
+ 
+ 
+Desenvolvido por:Guilherme Caricoco
+
+Ferramentas usadas:HTML,CSS,Javascript,PHP,MySQL
